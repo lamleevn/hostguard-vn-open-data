@@ -1,0 +1,86 @@
+{
+  "id": "case-001-saison",
+  "schema_version": "1.0.0",
+  "project": "HostGuard VN",
+  "status": "published",
+  "guest_name": "Saison",
+  "age": null,
+  "nationality": "Canada",
+  "location_from": "Markham, Canada",
+  "airbnb_stats": {
+    "trips": 30,
+    "reviews": 8,
+    "years_active": 8,
+    "profile_notes": "Hồ sơ Airbnb hiển thị huy hiệu xác minh (shield). Phần chân ảnh hồ sơ có dòng xếp hạng trung bình (nhìn thấy '5.0' theo 8 đánh giá)."
+  },
+  "alert_area": "TP. Hồ Chí Minh (Sài Gòn)",
+  "reasons": [
+    "Nghi vấn đòi hoàn tiền",
+    "Quá hạn visa"
+  ],
+  "reasons_en": [
+    "Suspected refund-seeking",
+    "Visa overstay"
+  ],
+  "posted_at": "2026-12-01T19:35:00+07:00",
+  "source_group": "Vietnam Airbnb Hosts Community",
+  "source_author": "GiftedOstrich480",
+  "source_url": "https://www.facebook.com/groups/718436558362980/permalink/3458940694312539/",
+  "summary_vi": "Khách Saison (Markham, Canada; hồ sơ Airbnb: 30 chuyến đi, 8 đánh giá, 8 năm hoạt động) lưu trú 4 đêm tại khu vực TP. Hồ Chí Minh. Đêm đầu, lúc 4:00 khách nhắn máy lạnh không dùng được; 9:00 chủ nhà thức dậy trả lời và đề nghị đến kiểm tra thì khách bảo không cần nữa. Sáng ngày trả phòng, khoảng 10:10, khách chụp ảnh thằn lằn và báo Airbnb (“There's a lizard in my room”). Chủ nhà đề nghị cử người lên xử lý nhưng không nhận được phản hồi. Tối cùng ngày, hỗ trợ Airbnb (Layomi, 20:42) liên hệ về đặt phòng với khách Saison. Chủ nhà yêu cầu bằng chứng rõ hơn vì ảnh chụp không chắc chắn được sự việc xảy ra tại nhà mình, và cho biết đã phản hồi ngay nhưng khách không trả lời. Chủ nhà cho rằng khách đang tìm cách đòi bồi hoàn. Cập nhật sau đó: khách bị cho là quá hạn visa 1 ngày; chủ nhà đã báo công an địa phương và cảnh báo các host nếu khách book quanh Sài Gòn thì báo công an.",
+  "summary_en": "Guest Saison (Markham, Canada; Airbnb profile: 30 trips, 8 reviews, 8 years active) stayed 4 nights in the Ho Chi Minh City area. On the first night, at 4:00 a.m., the guest messaged that the air conditioner was not working; at 9:00 a.m. the host replied and offered to come check, after which the guest said it was no longer needed. On the morning of checkout, around 10:10, the guest photographed a lizard and reported it to Airbnb (“There's a lizard in my room”). The host offered to send someone to handle it but received no reply. That evening, Airbnb Support (Layomi, 20:42) contacted the host about the reservation with guest Saison. The host asked Airbnb for clearer evidence, because the photo did not clearly prove the incident happened at this listing, and said they replied immediately but got no further response from the guest. The host believes the guest is seeking a refund. A later update stated the guest was 1 day past visa expiry; the host reported this to local police and warned other hosts to notify police if the guest books around Saigon.",
+  "original_post_excerpt": "Mọi người cho em hỏi có ai từng tiếp qua khách này chưa?\n\nNgày đầu in, nhắn cho e lúc 4am là máy lạnh không xài được. 9am e thức dậy trả lời liền là đến kiểm tra thì sau đó nó bảo không cần nữa\n\nỞ 4 đêm đến mai là out thì sáng nó chụp hình nó kêu có thằn lằn. E nói cần xử lý e cho người lên nhưng không trả lời. Đến tối e nhận được tin nhắn support airbnb gửi cho e như ảnh\n\nEm có nhắn lại với airbnb là khách cần đưa ra bằng chứng rõ hơn vì với ảnh chụp đó em không chắc sự việc xảy ra ở Home e hay nơi nào?\n\nNgoài ra, ngay sau khi nhận tin nhắn e phản hồi liền thì không thấy trả lời.\n\nAirbnb hiện tại vẫn chưa có nói rõ phương án nhưng e khá chắc khách này nó muốn được bồi hoàn đây nè. Cho e xin tip đối phó với ạ\n\nUPDATE MỚI Ạ\n\nNó quá hạn visa 1 ngày rồi ạ. Em vừa báo công an địa phương. Mọi người chú ý nếu nó có book quanh SG thì báo cho công an nha",
+  "original_post_transcription_note": "Nguyên văn được chép lại từ ảnh chụp màn hình bài viết gốc (saison-fb-post-evidence.png), kết hợp OCR tiếng Việt và đối chiếu trực quan. Một số dấu thanh/chính tả đã được chuẩn hóa (ví dụ: 'thằng lằng' → 'thằn lằn', 'tra lời' → 'trả lời', 'như anh' → 'như ảnh'). Bài viết trên Facebook ghi '7 giờ' tại thời điểm chụp ảnh; thời điểm đăng được lưu theo hồ sơ thu thập: 19:35 ngày 01/12/2026 (Asia/Bangkok, UTC+7).",
+  "attached_support_thread": {
+    "visible_in": "evidence/saison-fb-post-evidence.png",
+    "guest_message": {
+      "from": "Saison",
+      "time_local": "10:10",
+      "text": "There's a lizard in my room"
+    },
+    "airbnb_support_message": {
+      "channel": "Nhóm hỗ trợ Airbnb (Đang mở)",
+      "agent": "Layomi",
+      "time_local": "20:42",
+      "visible_reservation_code": "PRPWW5CK",
+      "reservation_code_note": "Mã đặt phòng nhìn thấy trên ảnh là PRPWW5CK; cạnh trái ảnh bị cắt nên có thể thiếu ký tự đứng trước (OCR đôi khi đọc thành IPRPWW5CK).",
+      "visible_text_excerpt": "chào, tôi là Layomi từ Airbnb. Tôi liên hệ với bạn về đặt phòng [?]PRPWW5CK với khách Saison. [Kh]ách đã bày tỏ lo ngại về việc có th[…] trong nhà/phòng cho thuê, cùng […] bằng chứng.",
+      "note": "Nội dung tin nhắn hỗ trợ bị cắt mép trái và phần cuối trong ảnh bằng chứng, nên chỉ lưu phần đọc được."
+    }
+  },
+  "comments_note": "Ảnh bằng chứng hiện có là ảnh bài viết (kèm đoạn hội thoại hỗ trợ Airbnb được đính trong bài), không ghi lại đầy đủ luồng bình luận công khai trên nhóm. Không suy diễn thêm bình luận không có trong tư liệu.",
+  "evidence_files": [
+    {
+      "path": "evidence/saison-avatar.jpg",
+      "filename": "saison-avatar.jpg",
+      "type": "avatar",
+      "description_vi": "Ảnh đại diện cắt từ hồ sơ Airbnb của khách Saison.",
+      "description_en": "Cropped Airbnb profile avatar of guest Saison.",
+      "sha256": "ea461b3b876431fc3ec2e4a968022bae9841f89b285efb8ca3d40cf2ffeb0d99",
+      "bytes": 41323
+    },
+    {
+      "path": "evidence/saison-profile.jpg",
+      "filename": "saison-profile.jpg",
+      "type": "profile_screenshot",
+      "description_vi": "Ảnh chụp hồ sơ Airbnb: tên Saison, Markham, Ca-na-đa, 30 chuyến đi, 8 đánh giá, 8 năm hoạt động.",
+      "description_en": "Airbnb profile screenshot: name Saison, Markham, Canada, 30 trips, 8 reviews, 8 years active.",
+      "sha256": "02d8610203578a84c330aa433b00034cd655f73a77c2968d31252814b9993d65",
+      "bytes": 65754
+    },
+    {
+      "path": "evidence/saison-fb-post-evidence.png",
+      "filename": "saison-fb-post-evidence.png",
+      "type": "source_post_screenshot",
+      "description_vi": "Ảnh chụp bài viết của GiftedOstrich480 trong nhóm Vietnam Airbnb Hosts Community, kèm ảnh thằn lằn và đoạn tin nhắn hỗ trợ Airbnb.",
+      "description_en": "Screenshot of the GiftedOstrich480 post in Vietnam Airbnb Hosts Community, including the lizard photo and Airbnb support message excerpt.",
+      "sha256": "eeea5bd8c04c538fa81003effa76d32b18d55a438bd76f7abde714384c2a129f",
+      "bytes": 541884
+    }
+  ],
+  "backup": {
+    "backed_up_at": "2026-12-02T23:01:00+07:00",
+    "timezone": "Asia/Bangkok (UTC+7)",
+    "purpose": "Sao lưu công khai để phòng trường hợp bài đăng Facebook bị xóa hoặc hạn chế truy cập.",
+    "purpose_en": "Public backup in case the original Facebook post is deleted or becomes inaccessible."
+  }
+}
