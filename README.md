@@ -99,3 +99,4 @@ Please record only what the source materials support; do not invent details. Do 
 | ID | Guest | Area | Reasons | Posted (UTC+7) | Link |
 | --- | --- | --- | --- | --- | --- |
 | case-001-saison | Saison (Canada) | TP. Hồ Chí Minh | Nghi vấn đòi hoàn tiền; Quá hạn visa | 2026-12-01 19:35 | [Open case](cases/case-001-saison/) |
+| case-002-christopher | Christopher (họ bị che / surname redacted) | Chưa nêu thành phố | Nghi vấn đòi hoàn tiền | 2026-12-02 10:35 (nhãn hiển thị) | [Open case](cases/case-002-christopher/) |

@@ -1,0 +1,91 @@
+{
+  "id": "case-002-christopher",
+  "schema_version": "1.0.0",
+  "project": "HostGuard VN",
+  "status": "published",
+  "guest_name": "Christopher",
+  "guest_name_note": "Bài viết không nêu tên; tên riêng Christopher đọc được trên màn hình Airbnb “Bạn đã chặn Christopher” do chủ nhà đăng kèm. Họ trên thẻ hồ sơ Airbnb đã được chủ bài che, không phục hồi.",
+  "guest_name_note_en": "The post text does not name the guest. The first name Christopher appears on the Airbnb “You blocked Christopher” screen attached by the host. The surname on the profile card was redacted by the original host and is not recovered here.",
+  "age": null,
+  "nationality": null,
+  "location_from": null,
+  "airbnb_stats": {
+    "trips": 43,
+    "reviews": 20,
+    "years_active": 10,
+    "profile_notes": "Thẻ hồ sơ Airbnb (ảnh đính kèm bài) hiển thị 43 chuyến đi, 20 đánh giá, 10 năm hoạt động và dòng “Đã xác minh danh tính”, kèm huy hiệu khiên hồng. Họ và vùng mắt trên ảnh đại diện đã được chủ bài che."
+  },
+  "alert_area": null,
+  "alert_area_note": "Bài viết chỉ nói khách ở căn hộ của chủ nhà (nhà của tác giả bài), không nêu thành phố hay quận. Không suy diễn khu vực.",
+  "reasons": [
+    "Nghi vấn đòi hoàn tiền"
+  ],
+  "reasons_en": [
+    "Suspected refund-seeking"
+  ],
+  "posted_at": "2026-12-02T10:35:00+07:00",
+  "posted_at_note": "Nhãn hiển thị cạnh tên tác giả trong bài là “2 tháng 12 lúc 10:35”. Khi rê chuột, Facebook đưa timestamp “Thứ Ba, 1 Tháng 12, 2026 lúc 19:35”. Hai mốc này khác nhau; hồ sơ lưu theo nhãn hiển thị trên bài, và ghi nhận cả mốc hover tại đây để đối chiếu.",
+  "posted_at_hover": "2026-12-01T19:35:00+07:00",
+  "source_group": "Vietnam Airbnb Hosts Community",
+  "source_author": "Nguyễn Ngân An",
+  "source_url": "https://www.facebook.com/groups/718436558362980/permalink/3459662900906985/",
+  "share_url": "https://www.facebook.com/share/p/1FDyzMrE4s/?mibextid=wwXIfr",
+  "summary_vi": "Khách Christopher (họ bị che trên hồ sơ; Airbnb: 43 chuyến đi, 20 đánh giá, 10 năm hoạt động, đã xác minh danh tính) lưu trú 9 đêm tại căn hộ của chủ nhà Nguyễn Ngân An. Trong thời gian ở, khách phản ánh internet không ổn định lúc nửa đêm; chủ nhà sắp xếp kỹ thuật đến sáng hôm sau nhưng khách không trả lời điện thoại, tin nhắn trên app và WhatsApp, không cho kỹ thuật vào căn hộ, rồi lúc 11:00 báo Airbnb rằng bị làm phiền bởi 17 tin nhắn, sau đó nhắn là không cần kiểm tra Wi-Fi nữa vì sắp trả phòng. Sau khi trả phòng, khách nêu một loạt vấn đề (lò sưởi không nóng, điều hòa lạnh, toilet có mùi, hành lang ồn, bể sục/bể bơi đóng cửa) và đòi hoàn gần 90% cho 9 đêm, trong đó có lý do “9 ngày không có mạng”; chủ nhà cho biết nhà mạng ghi nhận khách đã dùng 51 GB và bể sục/bể bơi được dùng 13 lượt bằng chính Face ID của khách. Hỗ trợ Airbnb từng báo sẽ hoàn tiền vì “lỗi bên host mất mạng”; sau khi chủ nhà gửi nhật ký sử dụng mạng và bằng chứng khác, vụ việc được khép lại và khoản thanh toán của chủ nhà không bị điều chỉnh. Chủ nhà đã chặn khách, đánh 1 sao, và cảnh báo khách này từng lưu trú tại Việt Nam, đã cho một host khác 1 sao, đồng thời hay nói “Thank you… everything is fine so far.” Bài viết không nêu quốc tịch, tuổi hay thành phố của chỗ ở.",
+  "summary_en": "Guest Christopher (surname redacted on the profile; Airbnb: 43 trips, 20 reviews, 10 years active, identity verified) stayed 9 nights in host Nguyễn Ngân An’s own apartment. During the stay he reported unstable internet at midnight. The host arranged a technician for the next morning, but the guest did not answer calls, in-app messages or WhatsApp, did not let the technician in, then at 11:00 told Airbnb he had been bothered by 17 messages, and later told the host not to continue checking the Wi-Fi because he was about to check out. After checkout he listed many issues (heater not hot, air conditioning too cold, a smelly toilet, a noisy corridor, jacuzzi/pool closed) and asked for a refund of nearly 90% of a 9-night stay, including a claim of “9 days with no internet at all.” The host says the ISP logged 51 GB of use and that the jacuzzi/pool was used 13 times with the guest’s own face ID. Airbnb Support at one point said it would refund him because of a “host internet outage”; after the host submitted usage logs and other evidence, the case was closed with no adjustment to the host’s payout. The host blocked the guest, left a 1-star review, and warned that he had stayed in Vietnam before, had given another host 1 star, and often said “Thank you… everything is fine so far.” The post does not state the guest’s nationality, age, or the city of the stay.",
+  "original_post_excerpt": "Chào cả nhà, e xin phép lên bài viết này, để tránh sau này có host nào va phải khách này thì sẽ không bị hoàn tiền 1 cách vô lý. Để giải quyết việc hoàn tiền này, em dành khá nhiều thời gian để chứng minh khách đã sử dụng dịch vụ/ toàn bộ những lời khách nói là không đúng sự thật với airbnb support.\n\nKhách ở căn hộ của em 9 đêm. Trong quá trình ở, có một thời điểm khách phản ánh Internet không ổn định. Ngay khi nhận được thông tin vaod nửa đêm, bên em đã liên hệ nhà mạng, sắp xếp kỹ thuật đến kiểm tra vào sáng hôm sau và cố gắng hỗ trợ nhanh nhất có thể.\n\nTuy nhiên, khi kỹ thuật đến thì lúc đó gọi đthoai, nhắn tin cả trên app và nhắn whatsapp, khách không phản hồi, sau đó khi khách tỉnh dậy vào lúc 11h, khách báo support rằng “bị chủ nhà làm phiền bằng 17 tin nhắn cả whatapp và trên app, trong đó, cụ thể như Hello, khách tính là 1 tin\n Are you awake - 1 tin??” chỉ vì chuyện internet, khách không cho kỹ thuật vào trong căn hộ để kiểm tra trực tiếp. Sau đó khách cũng nhắn lại rằng không cần tiếp tục kiểm tra Wi-Fi nữa, thank you các thứ, rồi tôi sắp đi rồi không phải lo lắng đâu tôi sắp check out rồi\n\nEm nghĩ sự việc đến đó là đã được xử lý trong khả năng của host, em chỉ báo kỹ thuật là khởi động lại cục phát mạng từ bên ngoài cho chắc, dù lúc đó họ check xong báo vẫn có mạng bthuong\n\nNhưng sau khi khách check-out, rất nhiều vấn đề khác bắt đầu được đưa ra cùng với một yêu cầu hoàn lại số tiền rất lớn.\n\nThật sự lúc đó em khá sốc.\n\nKhách đưa ra 1 list dài như sớ, 1 loạt vấn đề, ví dụ như lò sưởi ko nóng (không cắm điện + không biết dùng), điều hoà làm tôi bị lạnh (bật cool mà dhoa nóng được mới giỏi) (à mà lúc ở tuyệt nhiên không nói câu nào với host ạ) , toilet nhà bạn có mùi (mà mùi chủ yếu từ chính chục túi rác a ấy ăn uống, lưu trú mà không chịu vứt/ không cho nhân viên vào phòng để dọn), rồi hành lang ồn (em đã nói với support, tiêu chuẩn cao thế nên thuê villa, biệt thự , chứ thuê chung cư mà đòi yên tĩnh nó khó lắm), khách bảo là bể sục jacuzzi /bể bơi bị đóng cửa, không dùng được tiện ích (ko dùng được mà thực tế khách dùng có 13 lượt thôi ạ, quét bằng face ID của chính khách ạ)..,việc khách đòi hoàn gần 90% sau khi ở 9 đêm không phải là vấn đề đối với em, thật ra căn hộ đó là nhà em, em hoàn toàn có thể hỗ trợ nếu khách khó khăn thật, nhưng như thế này nó kinh khủng quá, mà là cảm giác nếu em không có đầy đủ tin nhắn, lịch sử trao đổi, hồ sơ kỹ thuật và bằng chứng từ các bên liên quan thì ai rơi vào khách này gần như không biết phải chứng minh sự việc như thế nào.\n\nTrong nhiều ngày em phải ngồi xem lại từng đoạn chat, từng mốc thời gian, liên hệ lại nhà mạng để xin dữ liệu sử dụng Internet, kiểm tra lịch sử kết nối và tổng hợp lại tất cả những gì đã xảy ra (anh ấy đòi hoàn tiền vì 9 ngày không có tí mạng nào, ko có tí mạng nào mà anh ấy dùng 51Gb, đấy là bên nhà mạng báo em chứ chả hiểu có mạng thật , không hiểu khách dùng mấy trăm Gb)\n\nChi tiết buồn cười nhất là support báo em lúc 23h hơn đêm là sẽ hoàn tiền cho khách vì “lỗi bên em mất mạng” rồi là em đã xác nhận với khách là nhà em mất mạng rồi nên họ sẽ trừ.\nEm mới nhấn mạnh rõ “Bạn phải phân biệt việc khách báo có sự cố mạng và chúng tôi hỗ trợ gọi kỹ thuật đến để kiểm tra mạng cho họ chứ không phải chúng tôi ghi nhận chúng tôi bị hỏng mạng” 2 việc hoàn toàn khác nhau, sau khi em gửi bằng chứng nhật ký sử dụng mạng, đoạn này mất thêm 1 khúc thời gian nữa để tranh luận qua lại.\n\nMay mắn là em đã lưu lại khá đầy đủ mọi thứ.\n\nSau quá trình Airbnb xem xét các thông tin và bằng chứng từ hai phía, khách kiện em rất nhiều lần, nên sự việc bị kéo theo lê thê nhiều ngày ,vụ việc cuối cùng đã được khép lại và phía em không bị điều chỉnh khoản thanh toán 1 đồng nào\nTrong lịch sử anh này đã từng lưu trú ở Việt Nam và đã cho 1 host khác 1 sao, và em tin rằng anh ấy vẫn sẽ quay trở lại lưu trú tiếp ở Viet nam tiếp theo, em mong ai gặp anh này, lưu ý khi giao tiếp, đừng vì nghe anh ấy nói mấy câu “Thank you..everything is fine so far” rồi chủ quan ạ.\n\nNhưng trải nghiệm lần này thật sự cho em một bài học rất lớn:\nHost đừng bao giờ nghĩ rằng một vấn đề nhỏ đã được xử lý xong thì sau này sẽ không cần đến bằng chứng nữa.\nNếu khách phản ánh bất kỳ vấn đề gì trong thời gian lưu trú, dù chỉ là ko co Wi-Fi, tiếng ồn, điều hòa hay bất kỳ tiện ích nào khác, em nghĩ nên:\n* trao đổi qua Airbnb càng nhiều càng tốt;\n* lưu lại toàn bộ tin nhắn;\n* chụp lại tình trạng căn hộ có ngày giờ nếu cần;\n* nếu có kỹ thuật đến kiểm tra thì lưu lịch sử làm việc;\n* nếu liên quan đến Internet, điện, nước hoặc dịch vụ của bên thứ ba thì nên xin luôn dữ liệu hoặc xác nhận từ nhà cung cấp;\n* ghi rõ thời điểm mình đã đề nghị hỗ trợ và khách phản hồi như thế nào.\nEm chia sẻ câu chuyện này không phải để tranh cãi đúng sai với bất kỳ ai, mà vì em thật sự hy vọng những host nào sau này có đón vị khách này sẽ cẩn thận hơn.\nHy vọng chia sẻ này sẽ giúp được ai đó tránh phải rơi vào tình huống căng thẳng giống em. Em đã block khách và đá.nh thẳng 1 sao ạ.",
+  "original_post_transcription_note": "Nguyên văn được chép từ nội dung bài viết trên Facebook (đã mở đầy đủ trong hộp thoại bài), giữ nguyên chính tả và cách viết của tác giả. Một số emoji không render được trong bản chép. Ảnh bằng chứng đã được cắt để bỏ thanh bên Facebook, quảng cáo, và ô “Trả lời dưới tên Lâm”.",
+  "comments_note": "Bài viết có nhiều bình luận công khai. Hồ sơ này không sao lưu luồng bình luận và không dùng bình luận của người khác làm tình tiết của ca.",
+  "evidence_files": [
+    {
+      "path": "evidence/christopher-avatar.jpg",
+      "filename": "christopher-avatar.jpg",
+      "type": "avatar",
+      "description_vi": "Ảnh đại diện cắt từ hồ sơ Airbnb của khách Christopher (mắt và họ đã được chủ bài che).",
+      "description_en": "Cropped Airbnb profile avatar of guest Christopher (eyes and surname already redacted by the original host).",
+      "sha256": "6f19ac4282e7cb19533bad488cee1ba6bf1750767b48da2ff9110e11bd7eedc2",
+      "bytes": 42316
+    },
+    {
+      "path": "evidence/christopher-profile.png",
+      "filename": "christopher-profile.png",
+      "type": "profile_screenshot",
+      "description_vi": "Ảnh chụp thẻ hồ sơ Airbnb: 43 chuyến đi, 20 đánh giá, 10 năm hoạt động, đã xác minh danh tính. Tên họ trên thẻ đã được chủ bài che.",
+      "description_en": "Airbnb profile card screenshot: 43 trips, 20 reviews, 10 years active, identity verified. The surname on the card was redacted by the original host.",
+      "sha256": "87e3b01a8962d0b375fb9bbd7b6e89285b697f40c16836eb93b528273773ecb9",
+      "bytes": 99481
+    },
+    {
+      "path": "evidence/christopher-blocked.png",
+      "filename": "christopher-blocked.png",
+      "type": "block_screenshot",
+      "description_vi": "Màn hình Airbnb “Bạn đã chặn Christopher” do chủ nhà Nguyễn Ngân An chụp và đăng kèm bài.",
+      "description_en": "Airbnb “You blocked Christopher” screen, posted as evidence by host Nguyễn Ngân An.",
+      "sha256": "f67e808fbc8b11d705a86758820c5a3f59501b1f6330acc439f0546bc831d85d",
+      "bytes": 196431
+    },
+    {
+      "path": "evidence/christopher-fb-post-1.png",
+      "filename": "christopher-fb-post-1.png",
+      "type": "source_post_screenshot",
+      "description_vi": "Ảnh chụp phần đầu bài viết của Nguyễn Ngân An trong nhóm Vietnam Airbnb Hosts Community (đã cắt khung Facebook/Messenger cá nhân).",
+      "description_en": "Screenshot of the first part of Nguyễn Ngân An’s post in Vietnam Airbnb Hosts Community (personal Facebook/Messenger chrome cropped out).",
+      "sha256": "ca2993bced524579462cdd903c52fa5de90dd9fe76bb0df8958928dfd2fe21c5",
+      "bytes": 586471
+    },
+    {
+      "path": "evidence/christopher-fb-post-2.png",
+      "filename": "christopher-fb-post-2.png",
+      "type": "source_post_screenshot",
+      "description_vi": "Ảnh chụp phần cuối bài viết (kết quả vụ việc, bài học, và hai ảnh bằng chứng đính kèm). Đã cắt ô bình luận cá nhân.",
+      "description_en": "Screenshot of the end of the post (outcome, lessons, and the two attached evidence photos). Personal comment composer cropped out.",
+      "sha256": "e7015ef7df9a417c3dcf34ca474facc81be155f61a366ba50aafa284bfc1ec6c",
+      "bytes": 378988
+    }
+  ],
+  "backup": {
+    "backed_up_at": "2026-12-04T09:20:00+07:00",
+    "timezone": "Asia/Bangkok (UTC+7)",
+    "purpose": "Sao lưu công khai để phòng trường hợp bài đăng Facebook bị xóa hoặc hạn chế truy cập.",
+    "purpose_en": "Public backup in case the original Facebook post is deleted or becomes inaccessible."
+  }
+}
