@@ -1,0 +1,116 @@
+{
+  "id": "case-004-alex-holland",
+  "uuid": "f097857c-f2d9-4f84-a4b4-d6367a81102e",
+  "schema_version": "1.0.0",
+  "project": "HostGuard VN",
+  "status": "published",
+  "guest_name": "Alex (Alexander Peter Holland)",
+  "guest_name_note": "Tên hiển thị trên Airbnb là “Alex”. Hộ chiếu Vương quốc Anh do chủ nhà đăng trong bình luận ghi họ HOLLAND, tên ALEXANDER PETER, quốc tịch BRITISH CITIZEN, sinh năm 1979.",
+  "guest_name_note_en": "The Airbnb display name is “Alex”. The UK passport posted by the host in the comments shows surname HOLLAND, given names ALEXANDER PETER, nationality BRITISH CITIZEN, born 1979.",
+  "age": null,
+  "birth_year": 1979,
+  "age_note": "Chỉ ghi năm sinh 1979 theo hộ chiếu; không công bố ngày/tháng sinh.",
+  "nationality": "Vương quốc Anh (Anh)",
+  "nationality_en": "United Kingdom (British)",
+  "location_from": null,
+  "airbnb_stats": null,
+  "booking": {
+    "status_vi": "Lượt đặt đã bị hủy",
+    "status_en": "Reservation cancelled",
+    "dates": "2026-12-01/2026-12-31",
+    "nights": 30,
+    "airbnb_display_name": "Alex"
+  },
+  "alert_area": "Sơn Trà, Đà Nẵng (TP. Đà Nẵng)",
+  "reasons": [
+    "Phá hoại tài sản",
+    "Gây rối/Ồn ào"
+  ],
+  "reasons_en": [
+    "Property damage",
+    "Disturbance/Noise"
+  ],
+  "posted_at": "2026-12-20T22:59:00+07:00",
+  "posted_at_note": "Nhãn hiển thị trên bài là “20 tháng 12 lúc 22:59”, tức 22:59 ngày 20/12/2026 (UTC+7).",
+  "source_group": "Vietnam Airbnb Hosts Community",
+  "source_author": "HandySeahorse970",
+  "source_url": "https://www.facebook.com/groups/718436558362980/permalink/3484390081767600/",
+  "share_url": "https://www.facebook.com/share/p/1R8sSmXzj4/",
+  "summary_vi": "Chủ nhà (thành viên ẩn danh HandySeahorse970) cảnh báo các host ở Đà Nẵng tránh một khách lưu trú tại khu vực Sơn Trà. Theo bài viết, khách thường xuyên say xỉn, quấy rối nhân viên lễ tân, cởi quần áo giữa sảnh và phá hoại tài sản; ảnh đính kèm cho thấy ổ khóa cửa bị phá, tivi bị lật úp, đồ nội thất bị xô lệch và nệm bị kéo ra ban công. Trong phần bình luận, chủ nhà xác nhận khách là người Anh, đăng ảnh hộ chiếu Vương quốc Anh (HOLLAND, ALEXANDER PETER, sinh năm 1979) và ảnh chụp lượt đặt Airbnb đã bị hủy (1–31/12/2026, 30 đêm, tên hiển thị Alex). Chủ nhà cho biết đang liên hệ Airbnb Support và hỏi cộng đồng về việc lập biên bản với công an khu vực cũng như yêu cầu bồi thường qua AirCover. Một thành viên khác nhận xét khách này từng gây hư hại ở nhiều nơi nhưng vẫn chưa có đánh giá 1 sao trên Airbnb.",
+  "summary_en": "The host (anonymous member HandySeahorse970) warned hosts in Da Nang about a guest staying in the Son Tra area. According to the post, the guest was frequently drunk, harassed reception staff, undressed in the lobby and damaged property; attached photos show a broken door lock, an overturned TV, displaced furniture and a mattress dragged onto the balcony. In the comments, the host confirmed the guest is British and posted the UK passport (HOLLAND, ALEXANDER PETER, born 1979) and a screenshot of the cancelled Airbnb reservation (1–31 Dec 2026, 30 nights, display name Alex). The host said they were contacting Airbnb Support and asked the community about filing a report with local police and claiming compensation through AirCover. Another member commented that this guest had caused damage at several places before but still had no 1-star review on Airbnb.",
+  "original_post_excerpt": "Các chủ host ở đà nẵng lưu ý tránh khách này nhé. Thường xuyên say xỉn và quấy rối nhân viên lễ tân. Cởi áo quần giữa sảnh. Phá hoại tài sản. Nó phá hỏng đồ đạc như vậy thì mình nên trình báo công an và đòi bồi thường như thế nào mn nhỉ. Lần đầu tiên trong đời gặp thể loại Tây điên bẩn bựa như vậy. Quá stress",
+  "original_post_transcription_note": "Nguyên văn chép từ bài viết của HandySeahorse970 trong nhóm Vietnam Airbnb Hosts Community. Ảnh chụp bài viết đã cắt sạch ảnh đính kèm có mặt khách, khung giao diện Facebook cá nhân và thanh bình luận.",
+  "comments_note": "Ghi nhận bổ sung từ bình luận của chính tác giả: xác nhận khách là người Anh, đăng hộ chiếu và ảnh lượt đặt đã bị hủy, đang liên hệ Airbnb Support và hỏi về lập biên bản công an / bồi thường AirCover; kèm nhận xét của một thành viên khác rằng khách từng gây hư hại ở nhiều nơi nhưng chưa có đánh giá 1 sao. Bình luận và ảnh của thành viên khác về một khách khác (không liên quan) đã được loại trừ.",
+  "privacy_note": "Ảnh hộ chiếu đã được che thông tin cá nhân (ảnh mặt, số hộ chiếu, ngày sinh, nơi sinh, ngày cấp/hết hạn, cơ quan cấp, chữ ký, MRZ). Không đưa ảnh chụp trực tiếp khuôn mặt/người của khách; ảnh đại diện trên màn hình Airbnb đã được che.",
+  "evidence_files": [
+    {
+      "path": "evidence/case-004-fb-post.png",
+      "filename": "case-004-fb-post.png",
+      "type": "source_post_screenshot",
+      "description_vi": "Ảnh chụp bài viết của thành viên ẩn danh HandySeahorse970 trong nhóm Vietnam Airbnb Hosts Community (chỉ phần tiêu đề, tên tác giả, thời gian đăng và nội dung bài; đã cắt ảnh đính kèm có mặt khách, thanh cảm xúc/bình luận và khung Facebook cá nhân).",
+      "description_en": "Screenshot of the post by anonymous member HandySeahorse970 in Vietnam Airbnb Hosts Community (dialog title, author, timestamp and post text only; attached photos showing the guest’s face, reaction/comment bar and personal Facebook chrome cropped out).",
+      "sha256": "3882a45ce19c9019e6f1fb9dbcbb65ebf3aa665cfc54d791c6091ac0620cec1f",
+      "bytes": 46336
+    },
+    {
+      "path": "evidence/case-004-airbnb-booking.png",
+      "filename": "case-004-airbnb-booking.png",
+      "type": "booking_screenshot",
+      "description_vi": "Ảnh chụp màn hình Airbnb “Lượt đặt đã bị hủy”, 1–31 tháng 12, 30 đêm, tên hiển thị Alex, do chủ nhà đăng trong phần bình luận. Ảnh đại diện khách đã được che đen.",
+      "description_en": "Airbnb screenshot “Reservation cancelled”, 1–31 December, 30 nights, display name Alex, posted by the host in the comments. The guest’s profile photo has been blacked out.",
+      "sha256": "8e6538340473577f76ba42010ce52af5ffdc2b4b0a381da9c721558d83859ef3",
+      "bytes": 313849
+    },
+    {
+      "path": "evidence/case-004-passport-redacted.png",
+      "filename": "case-004-passport-redacted.png",
+      "type": "identity_document_redacted",
+      "description_vi": "Ảnh hộ chiếu Vương quốc Anh do chủ nhà đăng trong bình luận, đã che đen ảnh chân dung, ảnh mờ bảo mật, số hộ chiếu, ngày sinh, nơi sinh, ngày cấp, ngày hết hạn, cơ quan cấp, mã đục lỗ và cả hai dòng MRZ. Chỉ còn thấy họ HOLLAND, tên ALEXANDER PETER, quốc tịch BRITISH CITIZEN và giới tính M.",
+      "description_en": "UK passport photo posted by the host in the comments, with the portrait, ghost image, passport number, date of birth, place of birth, issue and expiry dates, authority, perforated code and both MRZ lines blacked out. Only surname HOLLAND, given names ALEXANDER PETER, nationality BRITISH CITIZEN and sex M remain visible.",
+      "sha256": "9f4338ab3197ada32333d6ae16ea6fba4b21156dc80868c96587d495b12e0754",
+      "bytes": 65366
+    },
+    {
+      "path": "evidence/case-004-damage-1.png",
+      "filename": "case-004-damage-1.png",
+      "type": "damage_photo",
+      "description_vi": "Ổ khóa/chốt cửa bị phá, khung cửa gỗ bị nứt vỡ (ảnh chủ nhà đăng kèm bài).",
+      "description_en": "Broken door lock/bolt with splintered wooden door frame (photo posted by the host with the post).",
+      "sha256": "d8acaa86884111e3589a4d72148dce6785547d5e0d3d57e4ac25768af509307c",
+      "bytes": 1197049
+    },
+    {
+      "path": "evidence/case-004-damage-2.png",
+      "filename": "case-004-damage-2.png",
+      "type": "damage_photo",
+      "description_vi": "Tivi màn hình phẳng bị lật úp, dựng ngược dựa vào giường và tường (ảnh chủ nhà đăng kèm bài).",
+      "description_en": "Flat-screen TV flipped over and propped upside down against the bed and wall (photo posted by the host with the post).",
+      "sha256": "6ecfc445d2ff4bdf96492fd488edd4741089614bf23b536e90085e9e318fde45",
+      "bytes": 1522930
+    },
+    {
+      "path": "evidence/case-004-damage-3.png",
+      "filename": "case-004-damage-3.png",
+      "type": "damage_photo",
+      "description_vi": "Ghế/đôn và đồ nội thất bị xô lệch, lật đổ giữa hai giường; phòng bừa bộn (ảnh chủ nhà đăng kèm bài).",
+      "description_en": "Chair/stool and furniture pushed over and displaced between the two beds; messy room (photo posted by the host with the post).",
+      "sha256": "f443ca33d9d2063f8525e91c66b151d8159ce98594df288311256324e12c644c",
+      "bytes": 2942568
+    },
+    {
+      "path": "evidence/case-004-damage-4.png",
+      "filename": "case-004-damage-4.png",
+      "type": "damage_photo",
+      "description_vi": "Ban công: nệm và chăn bị kéo ra, treo trên giá phơi đồ, đồ đạc bừa bộn (ảnh chủ nhà đăng kèm bài).",
+      "description_en": "Balcony: mattress and bedding dragged out and hung over the drying rack, belongings scattered (photo posted by the host with the post).",
+      "sha256": "321c52b71ea7588ac37c3f3625671e48783df222f7cbfce105541231dc1e47a8",
+      "bytes": 2350914
+    }
+  ],
+  "backup": {
+    "backed_up_at": "2026-12-24T12:08:00+07:00",
+    "timezone": "Asia/Bangkok (UTC+7)",
+    "purpose": "Sao lưu công khai để phòng trường hợp bài đăng Facebook bị xóa hoặc hạn chế truy cập.",
+    "purpose_en": "Public backup in case the original Facebook post is deleted or becomes inaccessible."
+  }
+}
