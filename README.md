@@ -102,3 +102,4 @@ Please record only what the source materials support; do not invent details. Do 
 | case-002-christopher | Christopher (họ bị che / surname redacted) | Chưa nêu thành phố | Nghi vấn đòi hoàn tiền | 2026-12-02 10:35 (nhãn hiển thị) | [Open case](cases/case-002-christopher/) |
 | case-003-phan-hoa-kalman-tibor | Phan Hoa (Việt Nam) & Kalman Tibor (Hungary, 1977) | Đà Nẵng | Gây rối/Ồn ào | 2026-12-22 13:18 | [Open case](cases/case-003-phan-hoa-kalman-tibor/) |
 | case-004-alex-holland | Alex (Alexander Peter Holland, United Kingdom, 1979) | Sơn Trà, Đà Nẵng | Phá hoại tài sản; Gây rối/Ồn ào | 2026-12-20 22:59 | [Open case](cases/case-004-alex-holland/) |
+| case-005-le-wei | 乐为 (nói Tiếng Trung / speaks Chinese) | Chưa nêu thành phố; tem hồ sơ: Vũng Tàu & TP. Hồ Chí Minh (12/2026) | Nghi vấn đòi hoàn tiền; Khác | 2026-12-25 09:21 | [Open case](cases/case-005-le-wei/) |

@@ -1,0 +1,77 @@
+{
+  "id": "case-005-le-wei",
+  "uuid": "5787051c-1cd3-4fcd-a33c-2dfb710c24ea",
+  "schema_version": "1.0.0",
+  "project": "HostGuard VN",
+  "status": "published",
+  "guest_name": "乐为",
+  "guest_name_note": "Tên hiển thị trên hồ sơ Airbnb đính kèm bài là “乐为”, vai trò “Khách”.",
+  "guest_name_note_en": "The display name on the Airbnb profile attached to the post is “乐为”, role “Khách” (Guest).",
+  "age": null,
+  "birth_year": null,
+  "age_note": "Hồ sơ Airbnb chỉ ghi “Sinh ra vào thập niên 00” (sinh trong thập niên 2000); không có năm sinh cụ thể.",
+  "nationality": null,
+  "nationality_en": null,
+  "location_from": null,
+  "languages": [
+    "Tiếng Trung"
+  ],
+  "airbnb_stats": {
+    "trips": 105,
+    "reviews": 50,
+    "rating": 4.8,
+    "years_active": 2,
+    "profile_notes": "Thẻ hồ sơ Airbnb (ảnh đính kèm bài) hiển thị 105 chuyến đi, 50 đánh giá, 2 năm hoạt động, dòng “Đánh giá Xếp hạng trung bình 4,8 theo 50 đánh giá”, “Công việc của tôi: Học sinh”, “Sinh ra vào thập niên 00”, “Nói Tiếng Trung”, “Đã xác minh danh tính” kèm huy hiệu khiên hồng. Mục “Tem du lịch của tôi” có tem Vũng Tàu, Việt Nam (tháng 12 năm 2026) và TP. Hồ Chí Minh, Việt Nam (tháng 12 năm 2026). Ảnh đại diện là ảnh chân dung người thật nên đã được che đen."
+  },
+  "booking": {
+    "nights": 2
+  },
+  "alert_area": "Chưa nêu thành phố trong bài; hồ sơ Airbnb có tem du lịch tháng 12/2026 tại Vũng Tàu, Việt Nam và TP. Hồ Chí Minh",
+  "alert_area_note": "Bài viết không nêu thành phố lưu trú. Không suy đoán lượt ở 2 đêm diễn ra tại Vũng Tàu hay TP. Hồ Chí Minh.",
+  "reasons": [
+    "Nghi vấn đòi hoàn tiền",
+    "Khác"
+  ],
+  "reasons_en": [
+    "Suspected refund-seeking",
+    "Other"
+  ],
+  "posted_at": "2026-12-25T09:21:00+07:00",
+  "posted_at_note": "Ảnh chụp hiển thị nhãn tương đối “12 giờ”; thời điểm đăng 09:21 ngày 25/12/2026 (UTC+7) theo dữ liệu bài viết đã xác minh.",
+  "source_group": "Vietnam Airbnb Hosts Community",
+  "source_author": "ModestHummingbird9269",
+  "source_url": "https://www.facebook.com/groups/718436558362980/permalink/3490658707807404/",
+  "share_url": "https://www.facebook.com/share/p/1ERi66pmrT/",
+  "summary_vi": "Chủ nhà (thành viên ẩn danh ModestHummingbird9269) kể về một khách ở 2 đêm: vào sáng của đêm thứ hai, khách báo có gián và đòi giảm 50%. Chủ nhà cho biết đã chặn cống nên nếu có gián thì chỉ là gián con rất nhỏ, và vẫn giảm 50% mà không kiểm tra, nhưng khách vẫn đánh giá 2 sao. Khi qua dọn, chủ nhà thấy phòng bừa bộn và khách đi vệ sinh không dội. Chủ nhà khuyên các host tránh khách này và đề nghị trả 500.000 đồng tiền cà phê cho ai để lại đánh giá 1–2 sao cho khách; hồ sơ này ghi nhận chi tiết đó một cách khách quan, không ủng hộ việc trả đũa. Ảnh đính kèm là hồ sơ Airbnb của khách tên 乐为: 105 chuyến đi, 50 đánh giá, 2 năm hoạt động, xếp hạng trung bình 4,8, ghi “Học sinh”, “Sinh ra vào thập niên 00”, “Nói Tiếng Trung”, “Đã xác minh danh tính”, cùng tem du lịch tháng 12/2026 tại Vũng Tàu và TP. Hồ Chí Minh. Bài không nêu thành phố nơi khách lưu trú. Bài có 17 bình luận; tác giả không trả lời bình luận nào, và không có bình luận nào đăng hộ chiếu, giấy tờ tùy thân hay liên kết hồ sơ Airbnb.",
+  "summary_en": "The host (anonymous member ModestHummingbird9269) described a guest who stayed 2 nights: on the morning of the second night, the guest reported cockroaches and asked for a 50% discount. The host said the drains were blocked so any cockroach would have to be very small, and still gave the 50% discount without checking, but the guest left a 2-star review. When cleaning afterwards, the host found the room messy and said the guest had not flushed the toilet. The host advised other hosts to avoid this guest and offered 500,000 VND for coffee to anyone who leaves the guest a 1–2 star review; this record notes that offer objectively and does not endorse retaliation. The attached image is the Airbnb profile of the guest named 乐为: 105 trips, 50 reviews, 2 years on Airbnb, average rating 4.8, listing “Học sinh” (student), “Sinh ra vào thập niên 00” (born in the 2000s), “Nói Tiếng Trung” (speaks Chinese) and “Đã xác minh danh tính” (identity verified), plus December 2026 travel stamps for Vũng Tàu and TP. Hồ Chí Minh. The post does not name the city where the guest stayed. The post has 17 comments; the author did not reply to any of them, and no comment posted a passport, ID document or Airbnb profile link.",
+  "original_post_excerpt": "Đây là một thằng khách bá dơ nó ở 2 đêm, vào sáng đêm thứ 2 nó bảo có gián (cống mình đã chặn nếu có gián thì gián baby phải nhỏ dưới nửa đốt ngón tay út mới lên đc) và đòi giảm 50%. Mình cũng đàng hoàng ko cần kiểm tra hào phóng giảm cho nó 50% luôn nhưng nó vẫn đánh 2 sao 🙁\nĐẶC BIỆT LÀ: khi qua dọn, phòng bừa bộn và nó đi cầu ko dội luôn 🙁 anh em gặp né nó, và ai review nó 1-2 sao nhắn mình... mình gửi ngay 500k uống cafe. Loại này phải để nó biết Việt Nam đ' dễ xơi 🙁",
+  "original_post_transcription_note": "Nguyên văn chép từ bài viết của ModestHummingbird9269 trong nhóm Vietnam Airbnb Hosts Community. Ảnh chụp bài viết đã cắt ảnh hồ sơ Airbnb đính kèm, thanh cuộn và thanh bình luận.",
+  "comments_note": "Bài có 17 bình luận. Tác giả không trả lời bình luận nào. Không có bình luận nào đăng hộ chiếu, giấy tờ tùy thân hay liên kết hồ sơ Airbnb. Một ảnh đính kèm trong bình luận của Chi Linh là câu hỏi về Trip.com, không liên quan đến khách này, nên không đưa vào hồ sơ.",
+  "privacy_note": "Ảnh đại diện trên hồ sơ Airbnb là ảnh chân dung người thật nên đã được che đen; huy hiệu xác minh được giữ lại. Không có số điện thoại, email hay mã đặt phòng trên ảnh. Không đưa ảnh bình luận không liên quan.",
+  "evidence_files": [
+    {
+      "path": "evidence/case-005-fb-post.png",
+      "filename": "case-005-fb-post.png",
+      "type": "source_post_screenshot",
+      "description_vi": "Ảnh chụp bài viết của thành viên ẩn danh ModestHummingbird9269 trong nhóm Vietnam Airbnb Hosts Community (tiêu đề hộp thoại, tên nhóm, tên tác giả, thời gian đăng và toàn bộ nội dung bài; đã cắt ảnh hồ sơ Airbnb đính kèm, thanh cuộn và thanh bình luận).",
+      "description_en": "Screenshot of the post by anonymous member ModestHummingbird9269 in Vietnam Airbnb Hosts Community (dialog title, group name, author, timestamp and full post text; attached Airbnb profile image, scrollbar and comment bar cropped out).",
+      "sha256": "3cf9cbaa5f49abd80048ae63a6105b3e4d49dcfdb3ca6e278308c8b157d2367a",
+      "bytes": 60542
+    },
+    {
+      "path": "evidence/case-005-airbnb-profile.png",
+      "filename": "case-005-airbnb-profile.png",
+      "type": "airbnb_profile_screenshot",
+      "description_vi": "Hồ sơ Airbnb đính kèm bài: tên 乐为, 105 chuyến đi, 50 đánh giá, 2 năm hoạt động, xếp hạng trung bình 4,8 theo 50 đánh giá, Học sinh, sinh thập niên 00, nói Tiếng Trung, đã xác minh danh tính; tem du lịch Vũng Tàu và TP. Hồ Chí Minh tháng 12 năm 2026. Đã cắt thanh trạng thái điện thoại và che đen ảnh đại diện có mặt người thật.",
+      "description_en": "Airbnb profile attached to the post: name 乐为, 105 trips, 50 reviews, 2 years on Airbnb, average rating 4.8 from 50 reviews, student, born in the 2000s, speaks Chinese, identity verified; December 2026 travel stamps for Vũng Tàu and TP. Hồ Chí Minh. Phone status bar cropped out and the profile photo showing a real person’s face blacked out.",
+      "sha256": "52013ba9207ced08e72278afb0d129b0a61cbc62907065b8de541c743563bb31",
+      "bytes": 439180
+    }
+  ],
+  "backup": {
+    "backed_up_at": "2026-12-26T13:00:00+07:00",
+    "timezone": "Asia/Bangkok (UTC+7)",
+    "purpose": "Sao lưu công khai để phòng trường hợp bài đăng Facebook bị xóa hoặc hạn chế truy cập.",
+    "purpose_en": "Public backup in case the original Facebook post is deleted or becomes inaccessible."
+  }
+}
