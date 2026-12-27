@@ -17,6 +17,7 @@ HostGuard VN community alert, backed up from a post in the **Vietnam Airbnb Host
 | **Lý do / Reasons** | Nghi vấn đòi hoàn tiền; Khác / Suspected refund-seeking; Other |
 | **Đăng lúc / Posted at** | 09:21, 25/12/2026 (Asia/Bangkok, UTC+7) |
 | **Tác giả nguồn / Source author** | ModestHummingbird9269 (thành viên ẩn danh / anonymous member) |
+| **Người đóng góp và chủ nhà / Contributor and host** | [Nguyễn Vinh (Vincent)](https://www.facebook.com/moazh.ump) — người dùng xác định là người đóng góp và chủ nhà; tên tác giả trên bài đăng vẫn là ModestHummingbird9269 / identified by the user as the contributor and host; the author name on the post remains ModestHummingbird9269 |
 | **Nguồn / Source** | [Bài viết trong Vietnam Airbnb Hosts Community](https://www.facebook.com/groups/718436558362980/permalink/3490658707807404/) |
 | **Dữ liệu máy đọc** | [`case.json`](case.json) |
 
